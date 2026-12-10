@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T05:31:58Z",
+  "updatedAt": "2026-12-10T06:05:20Z",
   "artifacts": [
     {
       "flavor": "clockinit",
@@ -21,28 +21,28 @@
       "app": "kiosk",
       "platform": "macos",
       "format": "dmg",
-      "version": "2.8.1",
-      "buildNumber": 216,
-      "tag": "v2.8.1+216",
+      "version": "2.9.0",
+      "buildNumber": 219,
+      "tag": "v2.9.0+219",
       "fileName": "clockinit-kiosk-macos.dmg",
-      "url": "https://github.com/clockin-it/app-distribution/releases/download/v2.8.1%2B216/clockinit-kiosk-macos.dmg",
-      "size": 65235847,
-      "sha256": "26cf55079338dac18c9f46e91a036851b3f42bfe6a2dc2bf8caa3bde7b9ed11c",
-      "publishedAt": "2026-10-30T00:02:25Z"
+      "url": "https://github.com/clockin-it/app-distribution/releases/download/v2.9.0%2B219/clockinit-kiosk-macos.dmg",
+      "size": 68363585,
+      "sha256": "e82f423f1cfaec18b5024bd2716d52ccfaf497da9373631a1a8ca89fbfaf0f99",
+      "publishedAt": "2026-12-10T05:31:58Z"
     },
     {
       "flavor": "clockinit",
       "app": "appadmin",
       "platform": "macos",
       "format": "dmg",
-      "version": "2.8.1",
-      "buildNumber": 216,
-      "tag": "v2.8.1+216",
+      "version": "2.9.0",
+      "buildNumber": 219,
+      "tag": "v2.9.0+219",
       "fileName": "clockinit-appadmin-macos.dmg",
-      "url": "https://github.com/clockin-it/app-distribution/releases/download/v2.8.1%2B216/clockinit-appadmin-macos.dmg",
-      "size": 65696060,
-      "sha256": "c15670a609f9d5a5e856f5855280298bd4cfd854595151d51a07f87500a51a61",
-      "publishedAt": "2026-10-30T00:02:25Z"
+      "url": "https://github.com/clockin-it/app-distribution/releases/download/v2.9.0%2B219/clockinit-appadmin-macos.dmg",
+      "size": 68540890,
+      "sha256": "c7ed1591d55d94f1c00075ef61572585497cece3efa7a43a3c24ee2918da0a26",
+      "publishedAt": "2026-12-10T05:31:58Z"
     }
   ]
 }
