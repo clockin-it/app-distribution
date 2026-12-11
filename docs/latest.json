@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T06:05:20Z",
+  "updatedAt": "2026-12-11T06:46:19Z",
   "artifacts": [
     {
       "flavor": "clockinit",
@@ -43,6 +43,48 @@
       "size": 68540890,
       "sha256": "c7ed1591d55d94f1c00075ef61572585497cece3efa7a43a3c24ee2918da0a26",
       "publishedAt": "2026-12-10T05:31:58Z"
+    },
+    {
+      "flavor": "clockinit_stag",
+      "app": "app",
+      "platform": "macos",
+      "format": "dmg",
+      "version": "3.0.0",
+      "buildNumber": 220,
+      "tag": "v3.0.0+220",
+      "fileName": "clockinit_stag-app-macos.dmg",
+      "url": "https://github.com/clockin-it/app-distribution/releases/download/v3.0.0%2B220/clockinit_stag-app-macos.dmg",
+      "size": 79499087,
+      "sha256": "461c681da5eb9ead6d7e7d895090ef29415d53dbc981e601c2884a4e38bca492",
+      "publishedAt": "2026-12-11T06:46:17Z"
+    },
+    {
+      "flavor": "clockinit_stag",
+      "app": "kiosk",
+      "platform": "macos",
+      "format": "dmg",
+      "version": "3.0.0",
+      "buildNumber": 220,
+      "tag": "v3.0.0+220",
+      "fileName": "clockinit_stag-kiosk-macos.dmg",
+      "url": "https://github.com/clockin-it/app-distribution/releases/download/v3.0.0%2B220/clockinit_stag-kiosk-macos.dmg",
+      "size": 67950884,
+      "sha256": "bdebc3aa3b6d3329cf31e1148369a6f29be9ea511eb72852051d0faa9e617ed2",
+      "publishedAt": "2026-12-11T06:46:17Z"
+    },
+    {
+      "flavor": "clockinit_stag",
+      "app": "appadmin",
+      "platform": "macos",
+      "format": "dmg",
+      "version": "3.0.0",
+      "buildNumber": 220,
+      "tag": "v3.0.0+220",
+      "fileName": "clockinit_stag-appadmin-macos.dmg",
+      "url": "https://github.com/clockin-it/app-distribution/releases/download/v3.0.0%2B220/clockinit_stag-appadmin-macos.dmg",
+      "size": 78539859,
+      "sha256": "e5933d99aef8f6f87676f451ae40972051b82f54ffae66c4ebef61c13eb36cd4",
+      "publishedAt": "2026-12-11T06:46:17Z"
     }
   ]
 }
